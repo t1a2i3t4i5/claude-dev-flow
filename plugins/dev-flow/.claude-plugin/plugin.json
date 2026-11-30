@@ -1,0 +1,10 @@
+{
+  "name": "dev-flow",
+  "version": "0.1.0",
+  "description": "issue → 実装 → リスク別レビュー → マージを通す Claude Code 用の開発フロー（スキル 5 本とレビュアー 4 体）",
+  "author": {
+    "name": "t1a2i3t4i5"
+  },
+  "repository": "https://github.com/t1a2i3t4i5/claude-dev-flow",
+  "keywords": ["workflow", "review", "issue", "japanese"]
+}

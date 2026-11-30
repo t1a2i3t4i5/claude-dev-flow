@@ -1,0 +1,14 @@
+{
+  "name": "claude-dev-flow",
+  "description": "Claude Code 用の開発フロー一式",
+  "owner": {
+    "name": "t1a2i3t4i5"
+  },
+  "plugins": [
+    {
+      "name": "dev-flow",
+      "source": "./plugins/dev-flow",
+      "description": "issue → 実装 → リスク別レビュー → マージを通すスキル 5 本とレビュアー 4 体"
+    }
+  ]
+}
