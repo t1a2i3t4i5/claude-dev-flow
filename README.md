@@ -58,7 +58,7 @@ claude plugin install dev-flow@claude-dev-flow
 
 | ファイル | 必要なもの | 読むもの |
 | --- | --- | --- |
-| `CLAUDE.md` | 「開発コマンド」表（既定ブランチ・セットアップ・テスト・静的解析・生成物・打ち切り時間） | `implement`、`independent-review`、全レビュアー |
+| `CLAUDE.md` | 「開発コマンド」表（既定ブランチ・セットアップ・テスト・静的解析・整形・生成物・打ち切り時間） | `implement`、`independent-review`、全レビュアー |
 | `CLAUDE.md` | 「触る前に読むもの」表、「破ると静かに壊れる約束」 | `implement`、全レビュアー |
 | `docs/git-workflow.md` | リスク判定表、**高リスク条件**、ブランチ命名規則、issue の運用、（任意）重大度の補足 | `write-issue`、`implement`、`quick-review`、`independent-review`、`merge` |
 | `docs/design-notes.md` | 設計上の約束（約束・理由・確かめ方・過去の事故） | `implement`、`reviewer-design`、`reviewer-quick` |
