@@ -44,10 +44,18 @@ if [[ -f $version_file ]]; then
     case $line in
       "managed: "*)
         rel=${line#managed: }
-        # 念のため .claude/skills/ と .claude/agents/ の外は触らない
+        # .claude/skills/<名前> と .claude/agents/<名前>.md の 1 階層だけを消す。
+        # 名前に / が入る行（../../src など）や . / .. は、記録が壊れているとみなして触らない
         case $rel in
-          .claude/skills/?*|.claude/agents/?*.md) rm -rf -- "${target:?}/$rel" ;;
+          .claude/skills/*|.claude/agents/*.md) ;;
+          *) echo "不正な記録を無視: $line" >&2; continue ;;
         esac
+        name=${rel#.claude/*/}
+        if [[ -z $name || $name == */* || $name == . || $name == .. ]]; then
+          echo "不正な記録を無視: $line" >&2
+          continue
+        fi
+        rm -rf -- "${target:?}/$rel"
         ;;
     esac
   done <"$version_file"

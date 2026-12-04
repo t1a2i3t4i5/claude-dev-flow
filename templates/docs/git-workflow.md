@@ -164,4 +164,4 @@ gh api -X DELETE repos/{owner}/{repo}/git/refs/heads/<親ブランチ>
 
 ### 浅いクローンで `origin/main...HEAD` が `no merge base` になる
 
-クラウドセッションのクローンは履歴が浅い。`git fetch --depth=200 origin main <現在のブランチ>` で履歴を足してから取り直す。
+クラウドセッションのクローンは履歴が浅い。`git fetch --depth=200 origin main` で main の履歴を足してから取り直す。現在のブランチ名を足すのは、そのブランチがリモートにも在る場合だけにする（無いブランチ名を渡すと fetch 全体が失敗する）。
